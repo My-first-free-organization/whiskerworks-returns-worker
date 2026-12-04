@@ -1,2 +1,8 @@
 # whiskerworks-returns-worker
-WhiskerWorks returns worker: part of the cat-commerce platform
+
+Owns the **returns** domain of WhiskerWorks.
+
+## Run
+```bash
+npm ci && npm run dev
+```
