@@ -9,7 +9,7 @@ export interface DentalChewsRequest {
 
 export class DentalChewsService {
   private readonly log = new Logger('dental-chews');
-  private readonly maxRetries = 6;
+  private readonly maxRetries = 2;
 
   async handle(req: DentalChewsRequest): Promise<boolean> {
     if (!req.sku || req.quantity <= 0) {
